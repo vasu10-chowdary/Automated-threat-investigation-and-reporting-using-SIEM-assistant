@@ -1,0 +1,48 @@
+# Python
+venv/
+.venv/
+**/venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Databases & Local Data
+*.db
+**/*.db
+*.sqlite3
+reports/
+*.log
+
+# Environment variables
+.env
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Presentations, Posters & College Slides Scratch Scripts
+/*.pptx
+/*.ppt
+/*.pdf
+/*.png
+/ref_stream.txt
+/add_border_to_slide14.py
+/create_ppt.py
+/fix_slide16.py
+/generate_clean_phase2_pptx.py
+/inspect_details.py
+/inspect_ref.py
